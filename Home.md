@@ -1,0 +1,31 @@
+# Reformatt: (version v1.0)
+Yet another useful Roblox module, designed to make coding easier.
+
+[![Reformatt+](https://img.shields.io/badge/github-reformattplus-6600ff?style=plastic&logo=github)](https://github.com/iamdanygit/reformatt/releases)
+[![Github Release](https://img.shields.io/badge/github-release-9999ff?style=plastic&logo=github)](https://github.com/iamdanygit/reformatt/releases)
+[![Roblox Release](https://img.shields.io/badge/roblox-release-9999ff?style=plastic&logo=roblox)](https://github.com/iamdanygit/reformatt/releases)
+[![Devforum Page](https://img.shields.io/badge/devforum-page-9999ff?style=plastic&logo=roblox)](https://github.com/iamdanygit/reformatt/releases)
+[![Documentation](https://img.shields.io/badge/wiki-documentation-6600ff?style=plastic&logo=mdbook)](https://github.com/iamdanygit/reformatt/releases)
+[![Changelog](https://img.shields.io/badge/wiki-changelog-6600ff?style=plastic&logo=mdbook)](https://github.com/iamdanygit/reformatt/releases)
+
+## Documentation
+* **[rft:Find()]()** - Replaces instance:FindFirstChild(target) for a newer version called "Find"
+* **[rft:TouchEvent()]()** - Replaces basePart.Touched:Connect(function(otherPart) for a never version called "TouchEvent"
+* **[rft:FindPlayerByHumanoid()]()** - Returns the Player by passing along the Player's Humanoid
+* **[rft:RandomPos()]()** - Generates and moves an instance to a random position determined by two minumum and maximum values
+* **[rft:RandomSize()]()** - Generates and sizes an instance to a random size determined by two minumum and maximum values
+* **[rft:RandomColor()]()** - Generates and colors an instance to a random color determined by two minumum and maximum values
+* **[rft:KillBrick()]()** - Turns any brick into a killbrick that kills players upon touching it
+* **[rft:SetPrecision()]()** - Specifies the required precision points of a number (number 25/3, precision 3 -> 8,334)
+* **[rft:Abbreviate()]()** - Shortens a number by adding a suffix at the end that acts as a multiplication (n, -K = n * 10^K)
+* **[rft:Countdown()]()** - Initiates a countdown for a specific amount of time determined by the number passed in
+* **[rft:Overhead()]()** - Inserts an overhead tag over a Player's head
+* **[rft:Notify()]()** - Sends the specified Player a notification with custom text and titles
+* **[rft:Ragdoll()]()** - Puts a Player in ragdoll mode, causing them to "lose balance"
+* **[rft:Tween()]()** - Tweens the specified instance along any property, without the need for extra lines of code
+* **[rft:ApplyTextEffects()]()** - Applies custom animations to any kind of text
+* **[rft:HttpRequest()]()** - Pings a web server to receive external data
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateMap()]()** - Generates a voxel map from a heightmap
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateTerrain()]()** - Generates smooth terrain from a heightmap
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:ApplyUIEffect]()** - Applies custom UI effects to any UI element such as shadows, particles, gradients, etc.
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:NewUIElement]()** - Inserts new types of elements such as sliders, checkboxes or radio buttons
