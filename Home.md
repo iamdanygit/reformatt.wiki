@@ -10,7 +10,7 @@ Yet another useful Roblox module, designed to make coding easier.
 
 ## Documentation
 * **[rft:Find()](https://github.com/iamdanygit/reformatt/wiki/rft:Find())** - Replaces instance:FindFirstChild(target) for a newer version called "Find"
-* **[rft:TouchEvent()]()** - Replaces basePart.Touched:Connect(function(otherPart) for a never version called "TouchEvent"
+* **[rft:TouchEvent()](https://github.com/iamdanygit/reformatt/wiki/rft:TouchEvent())** - Replaces basePart.Touched:Connect(function(otherPart) for a never version called "TouchEvent"
 * **[rft:FindPlayerByHumanoid()]()** - Returns the Player by passing along the Player's Humanoid
 * **[rft:RandomPos()]()** - Generates and moves an instance to a random position determined by two minumum and maximum values
 * **[rft:RandomSize()]()** - Generates and sizes an instance to a random size determined by two minumum and maximum values
