@@ -1,4 +1,4 @@
-<h1>Reformatt:</h1>
+<h1>Reformatt Documentation:</h1>
 
 For the model or extra documentation, follow the links below:
 
