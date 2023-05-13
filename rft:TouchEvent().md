@@ -13,10 +13,10 @@ module:TouchEvent(instance: BasePart, callback: (instance: Instance, otherPart: 
 |-------------------|
 |[`instance`](https://create.roblox.com/docs/reference/engine/classes/Instance): BasePart getting touched|
 |[`otherPart`](https://create.roblox.com/docs/reference/engine/classes/Instance): BasePart touching instance|
-|[`hasHumanoid`](https://create.roblox.com/docs/scripting/luau/booleans): Checks if the otherPart has a Humanoid|
-|[`humanoid`](https://create.roblox.com/docs/reference/engine/classes/Humanoid): If found, this refers to the otherPart's Humanoid|
-|[`isPlayer`](https://create.roblox.com/docs/scripting/luau/booleans): Checks if the otherPart is a Player|
-|[`player`](https://create.roblox.com/docs/reference/engine/classes/Player): If is a Player, this refers to the otherPart's Player object|
+|[hasHumanoid](https://create.roblox.com/docs/scripting/luau/booleans): Checks if the otherPart has a Humanoid|
+|[humanoid](https://create.roblox.com/docs/reference/engine/classes/Humanoid): If found, this refers to the otherPart's Humanoid|
+|[isPlayer](https://create.roblox.com/docs/scripting/luau/booleans): Checks if the otherPart is a Player|
+|[player](https://create.roblox.com/docs/reference/engine/classes/Player): If is a Player, this refers to the otherPart's Player object|
 
 ## Usage:
 ```lua
