@@ -1,4 +1,5 @@
 # Documentation: **rft:RandomSize()**
+Generates and sizes an instance to a random size determined by two minumum and maximum values
 
 ## Syntax:
 ```lua
