@@ -1,4 +1,5 @@
 # Documentation: **rft:KillBrick()**
+Turns any brick into a killbrick that kills players upon touching it
 
 ## Syntax:
 ```lua
