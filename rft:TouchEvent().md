@@ -1,4 +1,5 @@
 # Documentation: **rft:TouchEvent()**
+Replaces basePart.Touched:Connect(function(otherPart) for a never version called "TouchEvent"
 
 ## Syntax:
 ```lua
