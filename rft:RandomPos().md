@@ -1,4 +1,5 @@
 # Documentation: **rft:RandomPos()**
+Generates and moves an instance to a random position determined by two minumum and maximum values
 
 ## Syntax:
 ```lua
