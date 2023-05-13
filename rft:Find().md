@@ -1,4 +1,5 @@
 # Documentation: **rft:TouchEvent()**
+Replaces instance:FindFirstChild(target) for a newer version called "Find"
 
 ## Syntax:
 ```lua
