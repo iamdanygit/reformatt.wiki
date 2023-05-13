@@ -1,4 +1,5 @@
 # Documentation: **rft:RandomColor()**
+Generates and colors an instance to a random color determined by two minumum and maximum values
 
 ## Syntax:
 ```lua
