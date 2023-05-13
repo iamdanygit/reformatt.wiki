@@ -1,4 +1,5 @@
 # Documentation: **rft:FindPlayerByHumanoid()**
+Returns the Player by passing along the Player's Humanoid
 
 ## Syntax:
 ```lua
