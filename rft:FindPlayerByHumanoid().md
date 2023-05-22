@@ -7,7 +7,7 @@ rft_cmds:FindPlayerByHumanoid(humanoid: Humanoid)
 ```
 |Argument|Desciption|
 |--------|-------|
-|[`humanoid`](https://create.roblox.com/docs/reference/engine/classes/Humanoid)|Player's Humanoid object|
+|[humanoid](https://create.roblox.com/docs/reference/engine/classes/Humanoid)|Player's Humanoid object|
 
 ## Usage:
 ```lua
