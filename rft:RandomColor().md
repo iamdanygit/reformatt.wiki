@@ -7,9 +7,9 @@ rft_cmds:RandomColor(instance: BasePart, min: Color3, max: Color3)
 ```
 |Argument|Desciption|
 |--------|-------|
-|[`instance`](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart that is going to be painted|
-|[`min`](https://create.roblox.com/docs/reference/engine/datatypes/Color3)|Minumum Color3 color range|
-|[`max`](https://create.roblox.com/docs/reference/engine/datatypes/Color3)|Maximum Color3 color range|
+|[instance](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart that is going to be painted|
+|[min](https://create.roblox.com/docs/reference/engine/datatypes/Color3)|Minumum Color3 color range|
+|[max](https://create.roblox.com/docs/reference/engine/datatypes/Color3)|Maximum Color3 color range|
 
 ## Usage:
 ```lua
