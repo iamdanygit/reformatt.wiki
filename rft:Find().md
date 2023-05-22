@@ -7,8 +7,8 @@ module:Find(instance: Instance, target: string)
 ```
 |Argument|Desciption|
 |--------|-------|
-|[`instance`](https://create.roblox.com/docs/reference/engine/classes/Instance)|Parent to scan for target|
-|[`target`](https://create.roblox.com/docs/scripting/luau/strings)|Target's name to find|
+|[instance](https://create.roblox.com/docs/reference/engine/classes/Instance)|Parent to scan for target|
+|[target](https://create.roblox.com/docs/scripting/luau/strings)|Target's name to find|
 
 ## Usage:
 ```lua
