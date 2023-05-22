@@ -7,7 +7,7 @@ rft_cmds:KillBrick(instance: BasePart)
 ```
 |Argument|Desciption|
 |--------|-------|
-|[`instance`](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart that is going to be turned into a killbrick|
+|[instance](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart that is going to be turned into a killbrick|
 
 ## Usage:
 ```lua
