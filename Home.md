@@ -22,6 +22,10 @@ Yet another useful Roblox module, designed to make coding easier.
 * **[rft:Overhead()](https://github.com/iamdanygit/reformatt/wiki/rft:Overhead())** - Inserts an overhead tag over a Player's head
 * **[rft:Ragdoll()](https://github.com/iamdanygit/reformatt/wiki/rft:Ragdoll())** - Puts a Player in ragdoll mode, causing them to "lose balance"
 * **[rft:Tween()](https://github.com/iamdanygit/reformatt/wiki/rft:Tween())** - Tweens the specified instance along any property, without the need for extra lines of code
+* **[rft:FindPlayersInRegion()](https://github.com/iamdanygit/reformatt/wiki/rft:FindPlayersInRegion())** - Returns a table with all the Player objects that were found inside a specific region
+* **[rft:FindCharactersInRegion()](https://github.com/iamdanygit/reformatt/wiki/rft:FindCharactersInRegion())** - Returns a table with all the character objects that were found inside a specific region
+* **[rft:Clone()](https://github.com/iamdanygit/reformatt/wiki/rft:Clone())** - Basically :Clone() but in one line and it supports a name, a parent and other parameters
+* **[rft:Create()](https://github.com/iamdanygit/reformatt/wiki/rft:Create())** - Basically Instance.new() but in one line and it supports a name, a parent and other parameters
 * **[rft:ApplyTextEffects()](https://github.com/iamdanygit/reformatt/wiki/rft:ApplyTextEffects())** - Applies custom animations to any kind of text
 * **[rft:HttpRequest()](https://github.com/iamdanygit/reformatt/wiki/rft:HttpRequest())** - Pings a web server to receive external data
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateMap()](https://github.com/iamdanygit/reformatt/wiki/rft:GenerateMap())** - Generates a voxel map from a heightmap
