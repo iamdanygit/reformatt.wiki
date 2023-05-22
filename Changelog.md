@@ -1,4 +1,32 @@
-# Reformatt: (version v1.0)
+# Reformatt: (version v1.1)
+* **UPDATE 2:** (20/05/2023)
+* Reformatt is now on the [DevForum](https://devforum.roblox.com/t/reformatt-another-helpful-tool-soon-coming-to-the-platform/2335851)
+* Added new items to the [documentation wiki](https://github.com/iamdanygit/reformatt/wiki)
+
+<details>
+<summary><b>UPDATE 2:</b> Changelog</summary>
+
+<br />
+
+|Features|
+|--------|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:FindPlayersInRegion()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:FindCharactersInRegion()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Clone()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Create()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Ragdoll()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:UnRagdoll()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Overhead()|
+|<img src="https://img.shields.io/badge/-soon-990000" width="20" /> rft:ApplyTextEffects()|
+|<img src="https://img.shields.io/badge/-soon-990000" width="20" /> rft:HttpRequest()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:ApplyUIEffect()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:Notify()|
+|<img src="https://img.shields.io/badge/-soon-990000" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:NewUIElement()|
+
+</details>
+
+<hr>
+
 * **UPDATE 1:** (13/05/2023)
 * Reformatt is now on [GitHub](https://github.com/iamdanygit/reformatt) and on the DevForum
 * Added new [documentation wiki](https://github.com/iamdanygit/reformatt/wiki)
