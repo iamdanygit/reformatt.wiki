@@ -25,7 +25,7 @@ Yet another useful Roblox module, designed to make coding easier.
 * **[rft:ApplyTextEffects()](https://github.com/iamdanygit/reformatt/wiki/rft:ApplyTextEffects())** - Applies custom animations to any kind of text
 * **[rft:HttpRequest()](https://github.com/iamdanygit/reformatt/wiki/rft:HttpRequest())** - Pings a web server to receive external data
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateMap()](https://github.com/iamdanygit/reformatt/wiki/rft:GenerateMap())** - Generates a voxel map from a heightmap
-* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateTerrain()](https://github.com/iamdanygit/reformatt/wiki/rft:GenerateTerrain())** - Generates smooth terrain from a heightmap
-* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:ApplyUIEffect](https://github.com/iamdanygit/reformatt/wiki/rft:ApplyUIEffect())** - Applies custom UI effects to any UI element such as shadows, particles, gradients, etc.
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateTerrain()](https://github.com/iamdanygit/reformatt/wiki/rft:GenerateMap())** - Generates smooth terrain from a heightmap
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:ApplyUIEffect()](https://github.com/iamdanygit/reformatt/wiki/rft:ApplyUIEffect())** - Applies custom UI effects to any UI element such as shadows, particles, gradients, etc.
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:Notify()](https://github.com/iamdanygit/reformatt/wiki/rft:Notify())** - Sends the specified Player a notification with custom text and titles
-* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:NewUIElement](https://github.com/iamdanygit/reformatt/wiki/rft:NewUIElement())** - Inserts new types of elements such as sliders, checkboxes or radio buttons
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:NewUIElement()](https://github.com/iamdanygit/reformatt/wiki/rft:NewUIElement())** - Inserts new types of elements such as sliders, checkboxes or radio buttons
