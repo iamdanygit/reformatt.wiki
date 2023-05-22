@@ -20,7 +20,6 @@ Yet another useful Roblox module, designed to make coding easier.
 * **[rft:Abbreviate()](https://github.com/iamdanygit/reformatt/wiki/rft:Abbreviate())** - Shortens a number by adding a suffix at the end that acts as a multiplication (n, -K = n * 10^K)
 * **[rft:Countdown()](https://github.com/iamdanygit/reformatt/wiki/rft:Countdown())** - Initiates a countdown for a specific amount of time determined by the number passed in
 * **[rft:Overhead()](https://github.com/iamdanygit/reformatt/wiki/rft:Overhead())** - Inserts an overhead tag over a Player's head
-* **[rft:Notify()](https://github.com/iamdanygit/reformatt/wiki/rft:Notify())** - Sends the specified Player a notification with custom text and titles
 * **[rft:Ragdoll()](https://github.com/iamdanygit/reformatt/wiki/rft:Ragdoll())** - Puts a Player in ragdoll mode, causing them to "lose balance"
 * **[rft:Tween()](https://github.com/iamdanygit/reformatt/wiki/rft:Tween())** - Tweens the specified instance along any property, without the need for extra lines of code
 * **[rft:ApplyTextEffects()](https://github.com/iamdanygit/reformatt/wiki/rft:ApplyTextEffects())** - Applies custom animations to any kind of text
@@ -28,4 +27,5 @@ Yet another useful Roblox module, designed to make coding easier.
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateMap()](https://github.com/iamdanygit/reformatt/wiki/rft:GenerateMap())** - Generates a voxel map from a heightmap
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:GenerateTerrain()](https://github.com/iamdanygit/reformatt/wiki/rft:GenerateTerrain())** - Generates smooth terrain from a heightmap
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:ApplyUIEffect](https://github.com/iamdanygit/reformatt/wiki/rft:ApplyUIEffect())** - Applies custom UI effects to any UI element such as shadows, particles, gradients, etc.
+* <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:Notify()](https://github.com/iamdanygit/reformatt/wiki/rft:Notify())** - Sends the specified Player a notification with custom text and titles
 * <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> **[rft:NewUIElement](https://github.com/iamdanygit/reformatt/wiki/rft:NewUIElement())** - Inserts new types of elements such as sliders, checkboxes or radio buttons
