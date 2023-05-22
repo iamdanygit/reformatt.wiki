@@ -3,17 +3,17 @@ Replaces basePart.Touched:Connect(function(otherPart) for a never version called
 
 ## Syntax:
 ```lua
-module:TouchEvent(instance: BasePart, callback: (instance: Instance, otherPart: Instance, hasHumanoid: boolean, humanoid: Humanoid, isPlayer: boolean, player: Player) -> ())
+module:TouchEvent(instance: BasePart, callback: (instance: Instance, otherPart: Instance, hasHumanoid: boolean, humanoid: Humanoid, isPlayer: boolean, player: Player) -> ()?)
 ```
 |Argument|Desciption|
 |--------|-------|
-|[`instance`](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart waiting to be touched|
-|[`callback`](https://create.roblox.com/docs/scripting/luau/functions#callbacks) |Function that executes as a response to touching|
+|[instance](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart waiting to be touched|
+|[callback](https://create.roblox.com/docs/scripting/luau/functions#callbacks) |Optional, function that executes as a response to touching|
 
 |Callback arguments:|
 |-------------------|
-|[`instance`](https://create.roblox.com/docs/reference/engine/classes/Instance): BasePart getting touched|
-|[`otherPart`](https://create.roblox.com/docs/reference/engine/classes/Instance): BasePart touching instance|
+|[instance](https://create.roblox.com/docs/reference/engine/classes/Instance): BasePart getting touched|
+|[otherPart](https://create.roblox.com/docs/reference/engine/classes/Instance): BasePart touching instance|
 |[hasHumanoid](https://create.roblox.com/docs/scripting/luau/booleans): Checks if the otherPart has a Humanoid|
 |[humanoid](https://create.roblox.com/docs/reference/engine/classes/Humanoid): If found, this refers to the otherPart's Humanoid|
 |[isPlayer](https://create.roblox.com/docs/scripting/luau/booleans): Checks if the otherPart is a Player|
