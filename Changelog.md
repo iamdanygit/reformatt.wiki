@@ -1,7 +1,7 @@
 # Reformatt: (version v1.1)
 * **UPDATE 2:** (20/05/2023)
 * Reformatt is now on the [DevForum](https://devforum.roblox.com/t/reformatt-another-helpful-tool-soon-coming-to-the-platform/2335851)
-* Added new items to the [documentation wiki](https://github.com/iamdanygit/reformatt/wiki)
+* Added new functions to the [documentation wiki](https://github.com/iamdanygit/reformatt/wiki)
 
 <details>
 <summary><b>UPDATE 2:</b> Changelog</summary>
