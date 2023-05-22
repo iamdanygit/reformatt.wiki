@@ -3,14 +3,14 @@ Generates and sizes an instance to a random size determined by two minumum and m
 
 ## Syntax:
 ```lua
-rft_cmds:RandomSize(instance: BasePart, min: Vector3, max: Vector3, tween: boolean, seconds: number, delayTime: number, easingStyle: Enum.EasingStyle, easingDirection: Enum.EasingDirection)
+rft_cmds:RandomSize(instance: BasePart, min: Vector3, max: Vector3, tween: boolean, seconds: number?, delayTime: number?, easingStyle: Enum.EasingStyle?, easingDirection: Enum.EasingDirection?)
 ```
 |Argument|Desciption|
 |--------|-------|
-|[`instance`](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart that is going to be resized|
-|[`min`](https://create.roblox.com/docs/reference/engine/datatypes/Vector3)|Minumum Vector3 size range|
-|[`max`](https://create.roblox.com/docs/reference/engine/datatypes/Vector3)|Maximum Vector3 size range|
-|[`tween`](https://create.roblox.com/docs/scripting/luau/booleans)|Boolean whether or not to be tweened|
+|[instance](https://create.roblox.com/docs/reference/engine/classes/BasePart)|BasePart that is going to be resized|
+|[min](https://create.roblox.com/docs/reference/engine/datatypes/Vector3)|Minumum Vector3 size range|
+|[max](https://create.roblox.com/docs/reference/engine/datatypes/Vector3)|Maximum Vector3 size range|
+|[tween](https://create.roblox.com/docs/scripting/luau/booleans)|Boolean whether or not to be tweened|
 |[seconds](https://create.roblox.com/docs/scripting/luau/numbers)|Time in seconds the tween lasts for|
 |[delayTime](https://create.roblox.com/docs/scripting/luau/numbers)|Time in seconds to delay before tweening|
 |[easingStyle](https://create.roblox.com/docs/reference/engine/enums/EasingStyle)|EasingStyle to tween|
