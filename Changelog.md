@@ -10,17 +10,17 @@
 
 |Features|
 |--------|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-wiki-9999ff" width="20" /> rft:Ragdoll()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-wiki-9999ff" width="20" /> rft:UnRagdoll()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-wiki-9999ff" width="20" /> rft:Overhead()|
 |<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:FindPlayersInRegion()|
 |<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:FindCharactersInRegion()|
 |<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Clone()|
 |<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Create()|
-|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Ragdoll()|
-|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:UnRagdoll()|
-|<img src="https://img.shields.io/badge/-new-993399" width="20" /> rft:Overhead()|
 |<img src="https://img.shields.io/badge/-soon-990000" width="20" /> rft:ApplyTextEffects()|
 |<img src="https://img.shields.io/badge/-soon-990000" width="20" /> rft:HttpRequest()|
 |<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:ApplyUIEffect()|
-|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:Notify()|
+|<img src="https://img.shields.io/badge/-new-993399" width="20" /> <img src="https://img.shields.io/badge/-wiki-9999ff" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:Notify()|
 |<img src="https://img.shields.io/badge/-soon-990000" width="20" /> <img src="https://img.shields.io/badge/-plus-6600ff" width="20" /> rft:NewUIElement()|
 
 </details>
